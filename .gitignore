@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+salida/
+debug.log
+.env
+.pytest_cache/
+*.pyc
